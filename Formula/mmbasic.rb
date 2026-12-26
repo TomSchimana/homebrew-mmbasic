@@ -1,17 +1,17 @@
 class Mmbasic < Formula
   desc "MMBasic interpreter for macOS, ported from MMBasic for Linux"
   homepage "https://github.com/TomSchimana/mmb4m"
-  version "0.9.1"
+  version "0.9.2"
   license :cannot_represent
 
   on_arm do
-    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.1/mmb4m-0.9.1-silicon.zip"
-    sha256 "2247903d5d5eece8a3d1d3790fdf5722a52e4d96dc9b823540740d55fe6baaf1"
+    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.2/mmb4m-0.9.2-silicon.zip"
+    sha256 "c9c83b53015eb67144fdf4a62b1b33fb127c8f034e0f6676bc5676fb4e74843e"
   end
 
   on_intel do
-    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.1/mmb4m-0.9.1-intel.zip"
-    sha256 "52394b7765da7514483ec3f9bc13e3dacb7350329503dae577464ce8325fcd61"
+    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.2/mmb4m-0.9.2-intel.zip"
+    sha256 "e89834e7a3e2218fa65c9b93d9a0a57339d2c0bb60a58d1d09827464ce289a31"
   end
 
   def install
