@@ -5,12 +5,12 @@ class Mmbasic < Formula
   license :cannot_represent
 
   on_arm do
-    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.2/mmb4m-0.9.2-silicon.zip"
+    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.2/mmb4m-0.9.2-macos-arm64.zip"
     sha256 "c9c83b53015eb67144fdf4a62b1b33fb127c8f034e0f6676bc5676fb4e74843e"
   end
 
   on_intel do
-    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.2/mmb4m-0.9.2-intel.zip"
+    url "https://github.com/TomSchimana/mmb4m/releases/download/v0.9.2/mmb4m-0.9.2-macos-x86_64.zip"
     sha256 "e89834e7a3e2218fa65c9b93d9a0a57339d2c0bb60a58d1d09827464ce289a31"
   end
 
